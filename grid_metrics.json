@@ -1,59 +1,59 @@
 {
-  "timestamp": "2026-11-30 02:48:31 UTC",
+  "timestamp": "2026-11-30 12:38:16 UTC",
   "settlement_date": "2026-11-30",
-  "settlement_period": 6,
-  "total_generation_gw": 25.7,
-  "scot_total_generation_gw": 5.6,
-  "uk_carbon_intensity": 117,
+  "settlement_period": 26,
+  "total_generation_gw": 36.2,
+  "scot_total_generation_gw": 6.6,
+  "uk_carbon_intensity": 126,
   "scottish_carbon_intensity": 2,
-  "total_wind_gw": 12.7,
+  "total_wind_gw": 17.7,
   "generation_mix": {
-    "wind": 50.5,
-    "gas": 25.9,
-    "nuclear": 12.8,
-    "biomass": 8.4,
-    "imports": 0.9,
-    "hydro": 0.8,
-    "other": 0.7
+    "wind": 51.3,
+    "gas": 28.4,
+    "nuclear": 9.3,
+    "biomass": 5.8,
+    "solar": 4.1,
+    "imports": 1.0
   },
   "scottish_generation_mix": {
-    "wind": 93.5,
-    "nuclear": 6.0,
-    "imports": 0.6
+    "wind": 93.8,
+    "nuclear": 5.2,
+    "imports": 0.5,
+    "solar": 0.5
   },
   "wind_country_split": {
-    "Scotland": 41.2,
-    "England & Wales": 58.8
+    "Scotland": 34.7,
+    "England & Wales": 65.3
   },
   "wind_capacity": {
     "gb_total": {
-      "gen_gw": 12.7,
+      "gen_gw": 17.7,
       "capacity_gw": 32.2,
-      "usage_perc": 39.4
+      "usage_perc": 55.1
     },
     "scotland": {
-      "gen_gw": 5.2,
+      "gen_gw": 6.2,
       "capacity_gw": 10.1,
-      "usage_perc": 51.5
+      "usage_perc": 61.4
     },
     "england_wales": {
-      "gen_gw": 7.5,
+      "gen_gw": 11.5,
       "capacity_gw": 22.1,
-      "usage_perc": 33.9
+      "usage_perc": 52.0
     }
   },
   "scottish_balance": {
-    "demand_gw": 2.3,
-    "generation_gw": 5.6,
+    "demand_gw": 3.3,
+    "generation_gw": 6.6,
     "net_export_gw": 3.3,
     "is_exporter": true
   },
-  "total_wasted_mwh": 8593.8,
+  "total_wasted_mwh": 54562.7,
   "fuel_breakdown": {
     "wind": {
-      "mwh": 8593.8,
-      "cost_gbp": 239417.18,
-      "homes_powered": 954866
+      "mwh": 54562.7,
+      "cost_gbp": 1608899.54,
+      "homes_powered": 6062522
     },
     "solar": {
       "mwh": 0.0,
@@ -66,15 +66,15 @@
       "homes_powered": 0
     }
   },
-  "whisky_pure_alcohol_litres_total": 1227685,
-  "whisky_litres": 1227685,
+  "whisky_pure_alcohol_litres_total": 7794671,
+  "whisky_litres": 7794671,
   "fossil_displacement": {
-    "gas_burned_m3": 1632822.0,
-    "co2_tonnes": 3007.8
+    "gas_burned_m3": 10366913.0,
+    "co2_tonnes": 19096.9
   },
   "bess_storage": {
-    "megapacks_needed": 2203,
-    "total_gwh": 8.59
+    "megapacks_needed": 13990,
+    "total_gwh": 54.56
   },
   "interconnectors": [
     {
@@ -146,48 +146,48 @@
       "lat": 58.15,
       "lon": -2.95,
       "fuel": "wind",
-      "wasted_mwh": 2884.2,
-      "cost_gbp": 94204
+      "wasted_mwh": 18253.1,
+      "cost_gbp": 640875
     },
     {
       "name": "Seagreen Offshore",
       "lat": 56.6,
       "lon": -1.75,
       "fuel": "wind",
-      "wasted_mwh": 2027.9,
-      "cost_gbp": 29746
+      "wasted_mwh": 12535.9,
+      "cost_gbp": 183880
     },
     {
       "name": "Beatrice Offshore",
       "lat": 58.12,
       "lon": -3.08,
       "fuel": "wind",
-      "wasted_mwh": 1088.8,
-      "cost_gbp": 62345
+      "wasted_mwh": 6546.6,
+      "cost_gbp": 331336
     },
     {
       "name": "Viking Wind Farm (Shetland)",
       "lat": 60.3,
       "lon": -1.27,
       "fuel": "wind",
-      "wasted_mwh": 856.0,
-      "cost_gbp": 16267
+      "wasted_mwh": 5144.0,
+      "cost_gbp": 97746
     },
     {
       "name": "Neart na Gaoithe",
       "lat": 56.25,
       "lon": -2.1,
       "fuel": "wind",
-      "wasted_mwh": 837.5,
-      "cost_gbp": 12620
+      "wasted_mwh": 4757.0,
+      "cost_gbp": 34989
     },
     {
       "name": "Kype Muir",
       "lat": 55.62,
       "lon": -3.97,
       "fuel": "wind",
-      "wasted_mwh": 153.8,
-      "cost_gbp": 1757
+      "wasted_mwh": 986.0,
+      "cost_gbp": 16963
     }
   ],
   "data_quality": {
@@ -205,5 +205,5 @@
     "substations_interconnectors_map": "static reference geography and labels",
     "gas_co2_homes_whisky_bess": "derived from curtailed MWh using fixed assumptions"
   },
-  "ai_summary": "Scottish wind is currently supplying an estimated 5.2 GW into the grid, with Scottish carbon intensity at 2 gCO2/kWh. So far today 8,594 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a3239,417. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
+  "ai_summary": "Scottish wind is currently supplying an estimated 6.2 GW into the grid, with Scottish carbon intensity at 2 gCO2/kWh. So far today 54,563 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a31,608,900. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
 }

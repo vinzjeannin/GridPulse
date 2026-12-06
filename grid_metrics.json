@@ -1,49 +1,49 @@
 {
-  "timestamp": "2026-12-05 18:31:18 UTC",
-  "settlement_date": "2026-12-05",
-  "settlement_period": 38,
-  "total_generation_gw": 38.2,
-  "scot_total_generation_gw": 2.8,
-  "uk_carbon_intensity": 237,
-  "scottish_carbon_intensity": 1,
-  "total_wind_gw": 4.5,
+  "timestamp": "2026-12-06 00:40:43 UTC",
+  "settlement_date": "2026-12-06",
+  "settlement_period": 2,
+  "total_generation_gw": 28.4,
+  "scot_total_generation_gw": 1.1,
+  "uk_carbon_intensity": 254,
+  "scottish_carbon_intensity": 2,
+  "total_wind_gw": 2.8,
   "generation_mix": {
-    "gas": 59.8,
-    "wind": 14.2,
-    "nuclear": 12.2,
-    "biomass": 8.5,
-    "imports": 5.3
+    "gas": 62.2,
+    "nuclear": 13.6,
+    "wind": 11.2,
+    "biomass": 8.4,
+    "imports": 4.5
   },
   "scottish_generation_mix": {
-    "wind": 83.6,
-    "nuclear": 16.2,
-    "imports": 0.2
+    "wind": 75.8,
+    "nuclear": 23.9,
+    "imports": 0.3
   },
   "wind_country_split": {
-    "Scotland": 51.8,
-    "England & Wales": 48.2
+    "Scotland": 29.2,
+    "England & Wales": 70.8
   },
   "wind_capacity": {
     "gb_total": {
-      "gen_gw": 4.5,
+      "gen_gw": 2.8,
       "capacity_gw": 32.2,
-      "usage_perc": 14.0
+      "usage_perc": 8.5
     },
     "scotland": {
-      "gen_gw": 2.3,
+      "gen_gw": 0.8,
       "capacity_gw": 10.1,
-      "usage_perc": 22.8
+      "usage_perc": 7.9
     },
     "england_wales": {
-      "gen_gw": 2.2,
+      "gen_gw": 1.9,
       "capacity_gw": 22.1,
-      "usage_perc": 10.0
+      "usage_perc": 8.6
     }
   },
   "scottish_balance": {
-    "demand_gw": 3.4,
-    "generation_gw": 2.8,
-    "net_export_gw": 0.6,
+    "demand_gw": 2.6,
+    "generation_gw": 1.1,
+    "net_export_gw": 1.5,
     "is_exporter": false
   },
   "total_wasted_mwh": 25088.4,
@@ -174,10 +174,9 @@
     "wind_capacity": "live (BM unit register, BM-registered wind only)",
     "scottish_total_generation": "derived: Scottish wind output divided by wind % of regional mix",
     "scottish_demand": "ESTIMATE: 9% of GB demand (no live feed)",
-    "curtailment": "live (Elexon accepted bids, Scottish units, UK day so far)",
-    "constraint_cost": "live (Elexon bid cashflows)",
+    "curtailment": "fallback: previous value carried forward",
     "substations_interconnectors_map": "static reference geography and labels",
     "gas_co2_homes_whisky_bess": "derived from curtailed MWh using fixed assumptions"
   },
-  "ai_summary": "Scottish wind is currently supplying an estimated 2.3 GW into the grid, with Scottish carbon intensity at 1 gCO2/kWh. So far today 25,088 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a3783,030. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
+  "ai_summary": "Scottish wind is currently supplying an estimated 0.8 GW into the grid, with Scottish carbon intensity at 2 gCO2/kWh. So far today 25,088 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a3783,030. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
 }

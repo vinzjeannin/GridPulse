@@ -1,39 +1,37 @@
 {
-  "timestamp": "2026-12-16 15:42:43 UTC",
+  "timestamp": "2026-12-16 22:50:03 UTC",
   "settlement_date": "2026-12-16",
-  "settlement_period": 32,
-  "total_generation_gw": 38.5,
-  "scot_total_generation_gw": 4.5,
-  "uk_carbon_intensity": 167,
+  "settlement_period": 46,
+  "total_generation_gw": 30.6,
+  "scot_total_generation_gw": 4.9,
+  "uk_carbon_intensity": 118,
   "scottish_carbon_intensity": 0,
-  "total_wind_gw": 8.8,
+  "total_wind_gw": 9.2,
   "generation_mix": {
-    "gas": 39.7,
-    "wind": 31.6,
-    "nuclear": 11.3,
-    "biomass": 8.7,
-    "imports": 7.7,
-    "solar": 0.9
+    "wind": 33.9,
+    "gas": 33.0,
+    "nuclear": 12.7,
+    "imports": 10.4,
+    "biomass": 9.9
   },
   "scottish_generation_mix": {
-    "wind": 91.9,
-    "nuclear": 8.0,
-    "solar": 0.2
+    "wind": 92.7,
+    "nuclear": 7.3
   },
   "wind_country_split": {
-    "Scotland": 46.6,
-    "England & Wales": 53.4
+    "Scotland": 48.9,
+    "England & Wales": 51.1
   },
   "wind_capacity": {
     "gb_total": {
-      "gen_gw": 8.8,
+      "gen_gw": 9.2,
       "capacity_gw": 32.2,
-      "usage_perc": 27.5
+      "usage_perc": 28.4
     },
     "scotland": {
-      "gen_gw": 4.1,
+      "gen_gw": 4.5,
       "capacity_gw": 10.1,
-      "usage_perc": 40.6
+      "usage_perc": 44.6
     },
     "england_wales": {
       "gen_gw": 4.7,
@@ -42,17 +40,17 @@
     }
   },
   "scottish_balance": {
-    "demand_gw": 3.5,
-    "generation_gw": 4.5,
-    "net_export_gw": 1.0,
+    "demand_gw": 2.8,
+    "generation_gw": 4.9,
+    "net_export_gw": 2.1,
     "is_exporter": true
   },
-  "total_wasted_mwh": 18250.5,
+  "total_wasted_mwh": 32480.2,
   "fuel_breakdown": {
     "wind": {
-      "mwh": 18250.5,
-      "cost_gbp": 434705.69,
-      "homes_powered": 2027833
+      "mwh": 32480.2,
+      "cost_gbp": 933222.22,
+      "homes_powered": 3608911
     },
     "solar": {
       "mwh": 0.0,
@@ -65,15 +63,15 @@
       "homes_powered": 0
     }
   },
-  "whisky_pure_alcohol_litres_total": 2607214,
-  "whisky_litres": 2607214,
+  "whisky_pure_alcohol_litres_total": 4640028,
+  "whisky_litres": 4640028,
   "fossil_displacement": {
-    "gas_burned_m3": 3467595.0,
-    "co2_tonnes": 6387.7
+    "gas_burned_m3": 6171238.0,
+    "co2_tonnes": 11368.1
   },
   "bess_storage": {
-    "megapacks_needed": 4679,
-    "total_gwh": 18.25
+    "megapacks_needed": 8328,
+    "total_gwh": 32.48
   },
   "interconnectors": [
     {
@@ -145,16 +143,16 @@
       "lat": 58.15,
       "lon": -2.95,
       "fuel": "wind",
-      "wasted_mwh": 15596.7,
-      "cost_gbp": 407141
+      "wasted_mwh": 26834.7,
+      "cost_gbp": 858041
     },
     {
       "name": "Seagreen Offshore",
       "lat": 56.6,
       "lon": -1.75,
       "fuel": "wind",
-      "wasted_mwh": 2149.9,
-      "cost_gbp": 25943
+      "wasted_mwh": 4099.9,
+      "cost_gbp": 49474
     },
     {
       "name": "Viking Wind Farm (Shetland)",
@@ -180,5 +178,5 @@
     "substations_interconnectors_map": "static reference geography and labels",
     "gas_co2_homes_whisky_bess": "derived from curtailed MWh using fixed assumptions"
   },
-  "ai_summary": "Scottish wind is currently supplying an estimated 4.1 GW into the grid, with Scottish carbon intensity at 0 gCO2/kWh. So far today 18,250 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a3434,706. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
+  "ai_summary": "Scottish wind is currently supplying an estimated 4.5 GW into the grid, with Scottish carbon intensity at 0 gCO2/kWh. So far today 32,480 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a3933,222. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
 }

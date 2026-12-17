@@ -1,58 +1,57 @@
 {
-  "timestamp": "2026-12-17 02:55:46 UTC",
+  "timestamp": "2026-12-17 09:04:18 UTC",
   "settlement_date": "2026-12-17",
-  "settlement_period": 6,
-  "total_generation_gw": 28.5,
-  "scot_total_generation_gw": 4.7,
-  "uk_carbon_intensity": 86,
-  "scottish_carbon_intensity": 0,
-  "total_wind_gw": 11.2,
+  "settlement_period": 19,
+  "total_generation_gw": 36.2,
+  "scot_total_generation_gw": 5.7,
+  "uk_carbon_intensity": 147,
+  "scottish_carbon_intensity": 4,
+  "total_wind_gw": 15.1,
   "generation_mix": {
-    "wind": 46.7,
-    "gas": 18.0,
-    "nuclear": 15.6,
-    "biomass": 11.7,
-    "imports": 7.9,
-    "hydro": 0.1
+    "wind": 57.7,
+    "gas": 18.5,
+    "nuclear": 13.7,
+    "biomass": 9.1,
+    "imports": 0.9
   },
   "scottish_generation_mix": {
-    "wind": 95.5,
-    "nuclear": 4.5,
-    "imports": 0.1
+    "wind": 95.3,
+    "nuclear": 3.9,
+    "imports": 0.8
   },
   "wind_country_split": {
-    "Scotland": 40.2,
-    "England & Wales": 59.8
+    "Scotland": 35.4,
+    "England & Wales": 64.6
   },
   "wind_capacity": {
     "gb_total": {
-      "gen_gw": 11.2,
+      "gen_gw": 15.1,
       "capacity_gw": 32.2,
-      "usage_perc": 34.7
+      "usage_perc": 47.0
     },
     "scotland": {
-      "gen_gw": 4.5,
+      "gen_gw": 5.4,
       "capacity_gw": 10.1,
-      "usage_perc": 44.6
+      "usage_perc": 53.5
     },
     "england_wales": {
-      "gen_gw": 6.7,
+      "gen_gw": 9.7,
       "capacity_gw": 22.1,
-      "usage_perc": 30.3
+      "usage_perc": 43.9
     }
   },
   "scottish_balance": {
-    "demand_gw": 2.6,
-    "generation_gw": 4.7,
-    "net_export_gw": 2.1,
+    "demand_gw": 3.3,
+    "generation_gw": 5.7,
+    "net_export_gw": 2.4,
     "is_exporter": true
   },
-  "total_wasted_mwh": 5436.0,
+  "total_wasted_mwh": 17647.6,
   "fuel_breakdown": {
     "wind": {
-      "mwh": 5436.0,
-      "cost_gbp": 98550.54,
-      "homes_powered": 604000
+      "mwh": 17647.6,
+      "cost_gbp": 375480.23,
+      "homes_powered": 1960844
     },
     "solar": {
       "mwh": 0.0,
@@ -65,15 +64,15 @@
       "homes_powered": 0
     }
   },
-  "whisky_pure_alcohol_litres_total": 776571,
-  "whisky_litres": 776571,
+  "whisky_pure_alcohol_litres_total": 2521085,
+  "whisky_litres": 2521085,
   "fossil_displacement": {
-    "gas_burned_m3": 1032840.0,
-    "co2_tonnes": 1902.6
+    "gas_burned_m3": 3353044.0,
+    "co2_tonnes": 6176.7
   },
   "bess_storage": {
-    "megapacks_needed": 1393,
-    "total_gwh": 5.44
+    "megapacks_needed": 4525,
+    "total_gwh": 17.65
   },
   "interconnectors": [
     {
@@ -145,16 +144,16 @@
       "lat": 58.15,
       "lon": -2.95,
       "fuel": "wind",
-      "wasted_mwh": 3543.5,
-      "cost_gbp": 80395
+      "wasted_mwh": 11163.0,
+      "cost_gbp": 303041
     },
     {
       "name": "Seagreen Offshore",
       "lat": 56.6,
       "lon": -1.75,
       "fuel": "wind",
-      "wasted_mwh": 1477.2,
-      "cost_gbp": 17826
+      "wasted_mwh": 5093.1,
+      "cost_gbp": 61460
     }
   ],
   "data_quality": {
@@ -172,5 +171,5 @@
     "substations_interconnectors_map": "static reference geography and labels",
     "gas_co2_homes_whisky_bess": "derived from curtailed MWh using fixed assumptions"
   },
-  "ai_summary": "Scottish wind is currently supplying an estimated 4.5 GW into the grid, with Scottish carbon intensity at 0 gCO2/kWh. So far today 5,436 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a398,551. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
+  "ai_summary": "Scottish wind is currently supplying an estimated 5.4 GW into the grid, with Scottish carbon intensity at 4 gCO2/kWh. So far today 17,648 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a3375,480. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
 }

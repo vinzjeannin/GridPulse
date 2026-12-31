@@ -1,37 +1,39 @@
 {
-  "timestamp": "2026-12-31 04:19:43 UTC",
+  "timestamp": "2026-12-31 12:34:21 UTC",
   "settlement_date": "2026-12-31",
-  "settlement_period": 9,
-  "total_generation_gw": 24.7,
-  "scot_total_generation_gw": 2.4,
-  "uk_carbon_intensity": 57,
+  "settlement_period": 26,
+  "total_generation_gw": 31.3,
+  "scot_total_generation_gw": 4.6,
+  "uk_carbon_intensity": 48,
   "scottish_carbon_intensity": 0,
-  "total_wind_gw": 14.3,
+  "total_wind_gw": 16.3,
   "generation_mix": {
-    "wind": 59.7,
-    "nuclear": 16.0,
-    "imports": 14.2,
-    "gas": 8.6,
-    "biomass": 1.3
+    "wind": 58.4,
+    "nuclear": 13.9,
+    "imports": 13.2,
+    "solar": 7.7,
+    "gas": 5.6,
+    "biomass": 1.1
   },
   "scottish_generation_mix": {
-    "wind": 89.8,
-    "nuclear": 10.2
+    "wind": 91.2,
+    "nuclear": 7.7,
+    "solar": 1.1
   },
   "wind_country_split": {
-    "Scotland": 15.6,
-    "England & Wales": 84.4
+    "Scotland": 25.4,
+    "England & Wales": 74.6
   },
   "wind_capacity": {
     "gb_total": {
-      "gen_gw": 14.3,
+      "gen_gw": 16.3,
       "capacity_gw": 32.2,
-      "usage_perc": 44.3
+      "usage_perc": 50.7
     },
     "scotland": {
-      "gen_gw": 2.2,
+      "gen_gw": 4.2,
       "capacity_gw": 10.1,
-      "usage_perc": 21.8
+      "usage_perc": 41.6
     },
     "england_wales": {
       "gen_gw": 12.1,
@@ -40,17 +42,17 @@
     }
   },
   "scottish_balance": {
-    "demand_gw": 2.2,
-    "generation_gw": 2.4,
-    "net_export_gw": 0.2,
+    "demand_gw": 2.8,
+    "generation_gw": 4.6,
+    "net_export_gw": 1.8,
     "is_exporter": true
   },
-  "total_wasted_mwh": 0.0,
+  "total_wasted_mwh": 5051.3,
   "fuel_breakdown": {
     "wind": {
-      "mwh": 0.0,
-      "cost_gbp": 0.0,
-      "homes_powered": 0
+      "mwh": 5051.3,
+      "cost_gbp": 68140.98,
+      "homes_powered": 561255
     },
     "solar": {
       "mwh": 0.0,
@@ -63,15 +65,15 @@
       "homes_powered": 0
     }
   },
-  "whisky_pure_alcohol_litres_total": 0,
-  "whisky_litres": 0,
+  "whisky_pure_alcohol_litres_total": 721614,
+  "whisky_litres": 721614,
   "fossil_displacement": {
-    "gas_burned_m3": 0.0,
-    "co2_tonnes": 0.0
+    "gas_burned_m3": 959747.0,
+    "co2_tonnes": 1768.0
   },
   "bess_storage": {
-    "megapacks_needed": 0,
-    "total_gwh": 0.0
+    "megapacks_needed": 1295,
+    "total_gwh": 5.05
   },
   "interconnectors": [
     {
@@ -137,7 +139,24 @@
       "status": "B6 Gateway Node"
     }
   ],
-  "locations": [],
+  "locations": [
+    {
+      "name": "Seagreen Offshore",
+      "lat": 56.6,
+      "lon": -1.75,
+      "fuel": "wind",
+      "wasted_mwh": 2505.6,
+      "cost_gbp": 33884
+    },
+    {
+      "name": "Moray Firth Offshore",
+      "lat": 58.15,
+      "lon": -2.95,
+      "fuel": "wind",
+      "wasted_mwh": 2434.4,
+      "cost_gbp": 32277
+    }
+  ],
   "data_quality": {
     "gb_generation_mix": "live (Carbon Intensity API)",
     "uk_carbon_intensity": "live (Carbon Intensity API)",
@@ -153,5 +172,5 @@
     "substations_interconnectors_map": "static reference geography and labels",
     "gas_co2_homes_whisky_bess": "derived from curtailed MWh using fixed assumptions"
   },
-  "ai_summary": "Scottish wind is currently supplying an estimated 2.2 GW into the grid, with Scottish carbon intensity at 0 gCO2/kWh. So far today 0 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a30. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
+  "ai_summary": "Scottish wind is currently supplying an estimated 4.2 GW into the grid, with Scottish carbon intensity at 0 gCO2/kWh. So far today 5,051 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a368,141. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
 }

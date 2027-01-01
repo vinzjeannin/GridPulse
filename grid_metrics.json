@@ -1,56 +1,56 @@
 {
-  "timestamp": "2026-12-31 20:19:24 UTC",
-  "settlement_date": "2026-12-31",
-  "settlement_period": 41,
-  "total_generation_gw": 32.6,
-  "scot_total_generation_gw": 4.5,
-  "uk_carbon_intensity": 60,
+  "timestamp": "2027-01-01 01:29:04 UTC",
+  "settlement_date": "2027-01-01",
+  "settlement_period": 3,
+  "total_generation_gw": 28.4,
+  "scot_total_generation_gw": 3.6,
+  "uk_carbon_intensity": 62,
   "scottish_carbon_intensity": 0,
-  "total_wind_gw": 16.6,
+  "total_wind_gw": 13.0,
   "generation_mix": {
-    "wind": 58.4,
-    "imports": 16.3,
-    "nuclear": 14.6,
-    "gas": 8.6,
-    "biomass": 2.0
+    "wind": 54.6,
+    "nuclear": 16.3,
+    "imports": 14.6,
+    "gas": 8.4,
+    "biomass": 6.0
   },
   "scottish_generation_mix": {
-    "wind": 92.6,
-    "nuclear": 7.4
+    "wind": 90.0,
+    "nuclear": 9.9
   },
   "wind_country_split": {
-    "Scotland": 25.5,
-    "England & Wales": 74.5
+    "Scotland": 24.3,
+    "England & Wales": 75.7
   },
   "wind_capacity": {
     "gb_total": {
-      "gen_gw": 16.6,
+      "gen_gw": 13.0,
       "capacity_gw": 32.2,
-      "usage_perc": 51.6
+      "usage_perc": 40.4
     },
     "scotland": {
-      "gen_gw": 4.2,
+      "gen_gw": 3.2,
       "capacity_gw": 10.1,
-      "usage_perc": 41.6
+      "usage_perc": 31.7
     },
     "england_wales": {
-      "gen_gw": 12.4,
+      "gen_gw": 9.8,
       "capacity_gw": 22.1,
-      "usage_perc": 56.1
+      "usage_perc": 44.3
     }
   },
   "scottish_balance": {
-    "demand_gw": 2.9,
-    "generation_gw": 4.5,
-    "net_export_gw": 1.6,
+    "demand_gw": 2.6,
+    "generation_gw": 3.6,
+    "net_export_gw": 1.0,
     "is_exporter": true
   },
-  "total_wasted_mwh": 13024.5,
+  "total_wasted_mwh": 753.5,
   "fuel_breakdown": {
     "wind": {
-      "mwh": 13024.5,
-      "cost_gbp": 322178.54,
-      "homes_powered": 1447166
+      "mwh": 753.5,
+      "cost_gbp": 21299.62,
+      "homes_powered": 83722
     },
     "solar": {
       "mwh": 0.0,
@@ -63,15 +63,15 @@
       "homes_powered": 0
     }
   },
-  "whisky_pure_alcohol_litres_total": 1860642,
-  "whisky_litres": 1860642,
+  "whisky_pure_alcohol_litres_total": 107642,
+  "whisky_litres": 107642,
   "fossil_displacement": {
-    "gas_burned_m3": 2474655.0,
-    "co2_tonnes": 4558.6
+    "gas_burned_m3": 143165.0,
+    "co2_tonnes": 263.7
   },
   "bess_storage": {
-    "megapacks_needed": 3339,
-    "total_gwh": 13.02
+    "megapacks_needed": 193,
+    "total_gwh": 0.75
   },
   "interconnectors": [
     {
@@ -143,16 +143,8 @@
       "lat": 58.15,
       "lon": -2.95,
       "fuel": "wind",
-      "wasted_mwh": 10253.0,
-      "cost_gbp": 284225
-    },
-    {
-      "name": "Seagreen Offshore",
-      "lat": 56.6,
-      "lon": -1.75,
-      "fuel": "wind",
-      "wasted_mwh": 2660.2,
-      "cost_gbp": 35974
+      "wasted_mwh": 753.5,
+      "cost_gbp": 21300
     }
   ],
   "data_quality": {
@@ -170,5 +162,5 @@
     "substations_interconnectors_map": "static reference geography and labels",
     "gas_co2_homes_whisky_bess": "derived from curtailed MWh using fixed assumptions"
   },
-  "ai_summary": "Scottish wind is currently supplying an estimated 4.2 GW into the grid, with Scottish carbon intensity at 0 gCO2/kWh. So far today 13,024 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a3322,179. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
+  "ai_summary": "Scottish wind is currently supplying an estimated 3.2 GW into the grid, with Scottish carbon intensity at 0 gCO2/kWh. So far today 754 MWh of Scottish generation has been turned down through Balancing Mechanism bids, at a constraint cost of about \u00a321,300. Transmission limits across the B6 boundary stop this low-carbon power reaching English demand centres, so gas plant further south must replace it, and the cost is recovered from bill payers through BSUoS charges."
 }
